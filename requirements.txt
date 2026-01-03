@@ -1,0 +1,6 @@
+# Text Analyzer Requirements
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# Optional: For testing (uncomment if needed)
+# pytest>=7.0.0
